@@ -1,0 +1,1 @@
+This supplementary dataset contains the core VASP input files, elastic tensor data, and temperature-dependent thermodynamic properties used in this study. These files are provided to ensure reproducibility and transparency of the density functional theory (DFT) calculations.
